@@ -45,7 +45,7 @@ The Gauzy API supports multiple authentication methods:
 
 ```bash
 git clone https://github.com/ever-co/gauzy-sdk-typescript.git
-cd ever-gauzy-sdk-typescript
+cd gauzy-sdk-typescript
 npm install
 npm run build
 npm test
